@@ -8,6 +8,6 @@
 }
 #df{
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 बराबर कॉलम बनाने के लिए */
+  grid-template-columns: repeat(2, 1fr); /* 3 बराबर कॉलम बनाने के लिए */
   gap: 10px;
 }
